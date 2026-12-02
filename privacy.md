@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Tacita Privacy Policy
 
-Effective date: November 25, 2026
+Effective date: December 3, 2026
 
 ## 1. Scope and who is responsible
 
@@ -17,7 +17,7 @@ The app is provided by **Zhe Wang**, an individual developer ("the Developer", "
 
 ## 2. In short
 
-- Your chat database, attachments, rules and saved keys stay on your device. If you choose to report an answer, the developer receives the report you review and confirm (section 7).
+- Your chat database, attachments, rules and saved keys stay on your device. We run no server that receives your chats. If you choose to report an answer, the developer receives the report you review and confirm (section 7).
 - **Answers come from the AI provider you configure.** Content goes directly from your device to the provider whose API key you entered, without passing through us.
 - **Before anything is sent, the app replaces detected sensitive content with codes (placeholders) or masks it**, and shows you what will be sent. Original values stay on your device and are restored there when the answer arrives.
 - **No ads, no analytics, no crash reporting, no tracking.**
@@ -32,7 +32,7 @@ The app is provided by **Zhe Wang**, an individual developer ("the Developer", "
 - This data is **excluded** from iCloud backup, Google backup and device-to-device transfer.
 - You can turn on an app lock (Face ID, fingerprint or device passcode) and hide the app in the app switcher.
 - On iPhone, copied text stays on the local clipboard and expires after two minutes. On Android, Tacita clears its own copy after two minutes when it can access the clipboard. It checks again when you return to the app or reopen it. Android 13 and later also mark the copy as sensitive. By default a copy restores placeholders, but credentials stay masked.
-- An image shared into the app is stored encrypted until the app picks it up, then deleted.
+- An image or text shared into the app is stored encrypted until the app picks it up, then deleted. Shared text only goes into a draft; nothing is sent until you send it.
 
 **Attachments and images.** Text extraction and image text recognition (OCR) happen on your device. Only the text you select is sent to a provider; original files, image pixels, and photo location and capture details are not.
 
@@ -42,7 +42,7 @@ The provider you connect (for example the built-in OpenAI or DeepSeek templates,
 
 - **The protected version of your current message**: detected sensitive content replaced with placeholders, masked, or the whole message held back. Today's date is added.
 - **Recent history from the same conversation**, protected again under the current rules. Other conversations are never included.
-- A fixed note explaining the placeholders to the model, plus tool descriptions when you use web access or "suggest protection".
+- A fixed note explaining the placeholders to the model, plus tool descriptions when you use web access, "suggest protection" or local actions (section 6).
 - **Attachments**: only the extracted, fully checked text you selected, and the file name.
 - **Conversation titles (on by default; turn off in Settings › Models)**: after the first answer, one extra request with at most the first 600 characters of your first message (protected), without attachments or the answer.
 - **Connection checks**: a request for the provider's model list, which includes your API key.
@@ -55,7 +55,9 @@ How a provider stores and uses what you send, including whether it trains on it,
 
 ## 5. Web search and page reading
 
-Web access is off by default. It is used only after you turn it on in a conversation and confirm a one-time notice. There are two routes:
+**Nothing is searched until you agree.** The setting "Web search on for new chats" is on by default, so before your first message in a new chat the app shows a notice about web access. If you decline, your message is sent without web access, and the setting is turned off.
+
+If you agree, web access is on in that chat. While the setting stays on, **later new chats that use the same search source start with web access on and do not ask again**. A different search source asks again. You can turn web access off for a chat from the add menu, or turn off the setting. There are two routes:
 
 - **Search built into the provider** (currently only certain verified models): the provider decides what to search and which pages to open. The app cannot see the queries it actually sends.
 - **Web access run by the app**: the model says what it wants to look up, and the app does it on your device. The possible recipients are listed below; the notice shown before you turn it on names the search source used in that conversation.
@@ -78,6 +80,8 @@ Search terms and URLs are kept on the device for at most 7 days (cleared the nex
 - **Links**: opened in the system browser only when you tap them, after showing the real domain. The app never loads remote images or link previews on its own.
 - **Saving and sharing files**: only when you choose to through the system save or share screens.
 - **Pro model download on iPhone**: when you request the model, iOS downloads the files from Apple’s asset hosting. This download does not include your conversations, attachments or provider keys. Analysis runs on your device.
+- **Local actions (on by default; turn off in Settings)**: with web access off, the model may prepare an email, text message, call, calendar event, share or map search as a card under its answer. The model sees placeholders for protected values; the app puts the original values back on your device. While local actions are on, the request also includes descriptions of these actions and your device's local time and time zone offset. Nothing goes to another app until you tap. After that, the content, including original values, is kept by that app (for example, a calendar event may sync to your iCloud or Google account) and is no longer protected by Tacita. Opening email, messages, calls or maps from an answer's menu works the same way. Cards are saved with the chat, and their drafts are sent with later messages in that chat, protected like the rest of the history. The app keeps a local record of which card you handed off, to what kind of app and when.
+- **Choosing a contact**: you can pick one email address or phone number in the system contact picker. The app receives only what you pick, with the contact's name. A contact added to your draft is checked and protected like text you type.
 - Diagnostics are generated on your device and you can choose to copy them. An optional connection to the developer for reporting an answer is described in section 7.
 
 If you email us, we receive your email address and message and use them only to reply. Please do not send API keys or private conversations by email.
@@ -97,7 +101,7 @@ When you confirm, the app sends the previewed report over HTTPS to `reports.taci
 
 - **iPhone**: Face ID (app lock only); App Group (only for the share extension's encrypted handoff). Files are picked with the system file picker, so no photo-library permission is needed.
 - **Android**: network access; the app lock uses the system biometric or device credential prompt. Files are picked and saved with the system picker, so no storage permission is needed.
-- The app does not request microphone, location, contacts, calendar or notification permissions.
+- The app does not request microphone, location, contacts, calendar or notification permissions. Contacts and calendar events go through system screens, which need no such permission.
 
 ## 10. Retention and deletion
 
