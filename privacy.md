@@ -7,13 +7,13 @@ permalink: /privacy/
 
 # Tacita Privacy Policy
 
-Effective date: December 3, 2026
+Effective date: December 5, 2026
 
 ## 1. Scope and who is responsible
 
 This policy covers the Tacita app for iPhone and Android ("the app"), including its share extension.
 
-The app is provided by **Zhe Wang**, an individual developer ("the Developer", "we"). For privacy questions or requests, email [tacita.app@gmail.com](mailto:tacita.app@gmail.com).
+The app is provided by **Zhe Wang**, an individual developer ("the Developer", "we"). For privacy questions or requests, email [tacita.app@gmail.com](mailto:tacita.app@gmail.com). Zhe Wang is responsible for how personal information is handled under this policy, and is the privacy officer or data protection contact where local law asks for one.
 
 ## 2. In short
 
@@ -44,7 +44,7 @@ The provider you connect (for example the built-in OpenAI or DeepSeek templates,
 - **Recent history from the same conversation**, protected again under the current rules. Other conversations are never included.
 - A fixed note explaining the placeholders to the model, plus tool descriptions when you use web access, "suggest protection" or local actions (section 6).
 - **Attachments**: only the extracted, fully checked text you selected, and the file name.
-- **Conversation titles (on by default; turn off in Settings › Models)**: after the first answer, one extra request with at most the first 600 characters of your first message (protected), without attachments or the answer.
+- **Conversation titles (on by default; turn off in Settings › AI providers)**: after the first answer, one extra request with at most the first 600 characters of your first message (protected), without attachments or the answer.
 - **Connection checks**: a request for the provider's model list, which includes your API key.
 
 Providers also see connection information such as your IP address, and your API key (used for billing).
@@ -80,8 +80,9 @@ Search terms and URLs are kept on the device for at most 7 days (cleared the nex
 - **Links**: opened in the system browser only when you tap them, after showing the real domain. The app never loads remote images or link previews on its own.
 - **Saving and sharing files**: only when you choose to through the system save or share screens.
 - **Pro model download on iPhone**: when you request the model, iOS downloads the files from Apple’s asset hosting. This download does not include your conversations, attachments or provider keys. Analysis runs on your device.
-- **Local actions (on by default; turn off in Settings)**: with web access off, the model may prepare an email, text message, call, calendar event, share or map search as a card under its answer. The model sees placeholders for protected values; the app puts the original values back on your device. While local actions are on, the request also includes descriptions of these actions and your device's local time and time zone offset. Nothing goes to another app until you tap. After that, the content, including original values, is kept by that app (for example, a calendar event may sync to your iCloud or Google account) and is no longer protected by Tacita. Opening email, messages, calls or maps from an answer's menu works the same way. Cards are saved with the chat, and their drafts are sent with later messages in that chat, protected like the rest of the history. The app keeps a local record of which card you handed off, to what kind of app and when.
-- **Choosing a contact**: you can pick one email address or phone number in the system contact picker. The app receives only what you pick, with the contact's name. A contact added to your draft is checked and protected like text you type.
+- **Local actions (on by default; turn off in Settings)**: the model may prepare an email, text message, call, calendar event, share or map search as a card under its answer. This also works with web access on, but once an answer has used web content, the app refuses any further action in that answer; you can ask for it in your next message. Addresses and numbers that did not come from you are marked. The model sees placeholders for protected values; the app puts the original values back on your device. While local actions are on, the request also includes descriptions of these actions and your device's local time and time zone offset. Nothing goes to another app until you tap. After that, the content, including original values, is kept by that app (for example, a calendar event may sync to your iCloud or Google account) and is no longer protected by Tacita. Opening email, messages, calls or maps from an answer's menu works the same way. Cards are saved with the chat, and their drafts are sent with later messages in that chat, protected like the rest of the history. The app keeps a local record of which card you handed off, to what kind of app and when.
+- **Age check on iPhone**: where the system says the law requires it, the app asks iOS whether you are 18 or over, and iOS asks you. The app uses the answer only to decide whether it can be used. It does not save the answer or send it anywhere, and asks iOS again the next time it starts. Elsewhere the app does not ask. Android does not ask.
+- **Choosing a contact**: you can pick one email address or phone number in the system contact picker. The app receives only what you pick, with the contact's name. It does not read your address book. If the name on a card (for example "Mom") is one you used yourself, the app keeps that name with the address or number you picked, encrypted on your device, and fills it in next time. These are never sent to a model. You can delete one or all of them in Settings, and recovery packages include them. A contact added to your draft is checked and protected like text you type.
 - Diagnostics are generated on your device and you can choose to copy them. An optional connection to the developer for reporting an answer is described in section 7.
 
 If you email us, we receive your email address and message and use them only to reply. Please do not send API keys or private conversations by email.
@@ -91,6 +92,8 @@ If you email us, we receive your email address and message and use them only to 
 TestFlight 1.0 (8) has no report action. In builds with **Report this answer**, long-press a saved answer, select a reason and edit the protected text. Review the complete report before confirming. It includes the selected answer as edited and protected, your reason, the provider and model labels, the app version, the report format version and a random report ID. Check for any private details that detection missed.
 
 When you confirm, the app sends the previewed report over HTTPS to `reports.tacitachat.com`. Cloudflare processes the request and uses the connection IP address for rate limiting. The Worker sends the report to the developer at `tacita.app@gmail.com`, hosted by Google. The IP address is not included in the report email. The app sends no other messages, attachments, keys or placeholder map with the report. The developer uses the email to review the reported answer. You can request deletion by emailing the developer with the report ID.
+
+To report illegal material, choose “Harmful or illegal content”. Settings › Report unsafe content explains how to report, and how people in Australia can complain to the eSafety Commissioner. A report may mention other people. We have no contact details for them, so we do not tell them about it.
 
 ## 8. Encrypted backups and exports
 
@@ -113,7 +116,7 @@ When you confirm, the app sends the previewed report over HTTPS to `reports.taci
 
 ## 11. International processing
 
-The provider you choose may process data outside your country or region (for example, OpenAI in the United States and DeepSeek in mainland China). Data goes directly from your device to the provider you choose, and, when web access is on, to the search services and websites listed in section 5; you decide whether and where it is sent. Using your own key does not by itself prevent international transfers. Cloudflare and Google may also process reports outside your country or region if you choose to submit one.
+The provider you choose may process data outside your country or region (for example, OpenAI in the United States and DeepSeek in mainland China). Data goes directly from your device to the provider you choose, and, when web access is on, to the search services and websites listed in section 5; you decide whether and where it is sent. Using your own key does not by itself prevent international transfers. Cloudflare and Google may also process reports outside your country or region if you choose to submit one. For users in Quebec: before reports could be sent outside Quebec, we assessed how Cloudflare and Google protect them, and we rely on their standard data protection terms.
 
 ## 12. Your rights
 
@@ -123,10 +126,17 @@ You can view, change, export and delete your local data directly in the app. For
 - **Mainland China**: personal information of minors under 14 is sensitive personal information and requires a guardian's consent.
 - **United States**: we do not sell personal information or "share" it for cross-context behavioral advertising.
 - **Japan, Korea, Taiwan, Hong Kong and Macao**: your rights under local law to access, correct or delete are unaffected; contact us at the email above.
+- **United Kingdom**: under the UK GDPR you can ask to access, correct or delete your information, to restrict or object to its use, and to receive a copy.
+- **Canada**: you have rights under PIPEDA and, in Quebec, under the Act respecting the protection of personal information in the private sector (Law 25).
+- **Australia, New Zealand and Singapore**: you can ask to access or correct your information.
+
+**Complaints.** Email us first. We confirm that we received your complaint within 30 days and tell you what we did about it. If you are not satisfied, you can complain to your regulator, for example the ICO (UK), the Office of the Privacy Commissioner of Canada, the Commission d’accès à l’information (Quebec), the Office of the Australian Information Commissioner, the Office of the Privacy Commissioner (New Zealand) or the Personal Data Protection Commission (Singapore).
+
+**How we handle personal information.** Only the developer handles the emails and reports described above. They are read only to reply or to review the reported answer, and report emails are deleted as described in section 10. Any incident that affects them is recorded, and we tell you and the regulator where the law requires it.
 
 ## 13. Children
 
-The app is not designed for children. If you believe a child's personal information has been sent to us by email, contact us and we will delete it.
+The app is for ages 18 and over only and is not designed for children. If you believe a child's personal information has been sent to us by email, contact us and we will delete it.
 
 ## 14. Security
 
