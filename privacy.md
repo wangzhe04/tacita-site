@@ -7,7 +7,7 @@ permalink: /privacy/
 
 # Tacita Privacy Policy
 
-Effective date: December 5, 2026
+Effective date: December 22, 2026
 
 ## 1. Scope and who is responsible
 
@@ -38,6 +38,8 @@ The app is provided by **Zhe Wang**, an individual developer ("the Developer", "
 
 ## 4. What is sent to the AI provider you choose
 
+**Nothing is sent until you allow it.** Before the app first contacts a provider, a permission screen names the recipient and its address, lists what is sent, and links to its privacy policy where we have one. This happens before your key is checked and before your first message. If you choose "Don't allow", nothing is sent to that provider. Each provider, and each host you enter yourself, needs its own permission. You can withdraw it at any time in Settings › Models and keys; from then on the app sends nothing to that provider. Your choice is kept only on your device.
+
 The provider you connect (for example the built-in OpenAI or DeepSeek templates, or a compatible endpoint you enter) receives:
 
 - **The protected version of your current message**: detected sensitive content replaced with placeholders, masked, or the whole message held back. Today's date is added.
@@ -53,6 +55,8 @@ Providers also see connection information such as your IP address, and your API 
 
 How a provider stores and uses what you send, including whether it trains on it, is governed by its own terms. We cannot control that or recall content already sent. Read the provider's privacy policy before connecting. You pay provider fees directly to the provider; they are separate from the app's price.
 
+**Level of protection.** Tacita sends your data to a provider only to provide the features you use: answers, chat titles and connection checks. We never share it for advertising or tracking. Every preset provider publishes a privacy policy that covers how it secures the data it receives and what it uses it for; the permission screen links to that policy. A third party can be a built-in recipient in Tacita, including the search services in section 5 and Cloudflare and Google in section 7, only on the condition that it gives your data the same or equal protection as this policy. If we learn that one does not, we will remove it. We cannot make this check for an address you enter yourself: read the policy of whoever runs it before you allow it.
+
 ## 5. Web search and page reading
 
 **Nothing is searched until you agree.** The setting "Web search on for new chats" is on by default, so before your first message in a new chat the app shows a notice about web access. If you decline, your message is sent without web access, and the setting is turned off.
@@ -63,8 +67,8 @@ If you agree, web access is on in that chat. While the setting stays on, **later
 - **Web access run by the app**: the model says what it wants to look up, and the app does it on your device. The possible recipients are listed below; the notice shown before you turn it on names the search source used in that conversation.
   - **General search** sends the query, with placeholders and protected content removed. A search is blocked if it contains anything you marked as secret. The query goes to one of the following, which bills it under its own pricing to your account there:
     - the search API of the provider you are connected to (currently DeepSeek, Kimi and Zhipu), using the same key;
-    - a search service you added a key for in Settings › Web search (Brave Search, Tavily, Exa);
-    - DeepSeek's search API, if you saved a DeepSeek key. **This can happen even when the conversation uses another provider's model**; the notice says so.
+    - a search service you added a key for in Settings › Web search (Brave Search, Tavily, Exa; adding one is not offered on iPhone and iPad);
+    - DeepSeek's search API, if you saved a DeepSeek key and allowed sending to DeepSeek. **This can happen even when the conversation uses another provider's model**; the notice says so.
     - If none of these is available, no general search is made.
   - **Page reading**: your device connects to the website directly, as a browser would, so the site can see your IP address. Only URLs you wrote in your current message, or URLs that appeared in this turn's results, are read. Only HTTPS is used; no cookies or account details are sent, and local-network or on-device addresses are never contacted. For URLs taken from results, the site's robots.txt is checked first and the page is not read if the site disallows it.
   - **Encyclopedia**: Wikipedia (Wikimedia Foundation). The query is handled the same way as search terms.
@@ -81,7 +85,7 @@ Search terms and URLs are kept on the device for at most 7 days (cleared the nex
 - **Saving and sharing files**: only when you choose to through the system save or share screens.
 - **Pro model download on iPhone**: when you request the model, iOS downloads the files from Apple’s asset hosting. This download does not include your conversations, attachments or provider keys. Analysis runs on your device.
 - **Local actions (on by default; turn off in Settings)**: the model may prepare an email, text message, call, calendar event, share or map search as a card under its answer. This also works with web access on, but once an answer has used web content, the app refuses any further action in that answer; you can ask for it in your next message. Addresses and numbers that did not come from you are marked. The model sees placeholders for protected values; the app puts the original values back on your device. While local actions are on, the request also includes descriptions of these actions and your device's local time and time zone offset. Nothing goes to another app until you tap. After that, the content, including original values, is kept by that app (for example, a calendar event may sync to your iCloud or Google account) and is no longer protected by Tacita. Opening email, messages, calls or maps from an answer's menu works the same way. Cards are saved with the chat, and their drafts are sent with later messages in that chat, protected like the rest of the history. The app keeps a local record of which card you handed off, to what kind of app and when.
-- **Age check on iPhone**: where the system says the law requires it, the app asks iOS whether you are 18 or over, and iOS asks you. The app uses the answer only to decide whether it can be used. It does not save the answer or send it anywhere, and asks iOS again the next time it starts. Elsewhere the app does not ask. Android does not ask.
+- **Age check on iPhone**: where the system says the law requires it, the app asks iOS whether you are 18 or over, and iOS asks you. The app uses the answer only to decide whether it can be used. It does not save the age range or send it anywhere, and asks iOS again the next time it starts. Elsewhere the app does not ask on its own; you can run the same check yourself in Settings › Age check; if it finds you are under 18, the app only remembers to check again the next time it opens. Android does not ask.
 - **Choosing a contact**: you can pick one email address or phone number in the system contact picker. The app receives only what you pick, with the contact's name. It does not read your address book. If the name on a card (for example "Mom") is one you used yourself, the app keeps that name with the address or number you picked, encrypted on your device, and fills it in next time. These are never sent to a model. You can delete one or all of them in Settings, and recovery packages include them. A contact added to your draft is checked and protected like text you type.
 - Diagnostics are generated on your device and you can choose to copy them. An optional connection to the developer for reporting an answer is described in section 7.
 
